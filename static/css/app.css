@@ -1,0 +1,9 @@
+
+/* Minimal polish */
+body { background: #f6f8fa; }
+.navbar { border-bottom-left-radius: 1rem; border-bottom-right-radius: 1rem; }
+.rounded-4 { border-radius: 1rem !important; }
+.card { border: 0; box-shadow: 0 6px 14px rgba(0,0,0,0.06); }
+.badge-soft { background: #eef7ee; color: #198754; }
+.table thead th { white-space: nowrap; }
+footer.small { color: #6c757d; }

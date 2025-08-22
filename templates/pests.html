@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="bg-white p-4 rounded-4 shadow-sm">
+  <h3 class="mb-3">{{ txt["pest_help"] }}</h3>
+  <form method="post" class="mb-3">
+    <label class="form-label">Enter symptoms (comma separated)</label>
+    <input class="form-control" name="symptoms" placeholder="e.g., curling leaves, sticky honeydew">
+    <button class="btn btn-success mt-2" type="submit">Diagnose</button>
+  </form>
+  {% if diagnosis %}
+    <div class="alert alert-info rounded-4 shadow-sm">
+      {% if diagnosis.name %}
+        <strong>Likely:</strong> {{ diagnosis.name }} (matched {{ diagnosis.matched }})<br>
+        <strong>Remedy:</strong> {{ diagnosis.remedy }}
+      {% else %}
+        {{ diagnosis.remedy }}
+      {% endif %}
+    </div>
+  {% endif %}
+  <h5 class="mt-4">Known pests</h5>
+  <ul class="list-group">
+    {% for p in pests %}
+      <li class="list-group-item">
+        <strong>{{ p.name }}</strong><br>
+        <small>Symptoms: {{ p.symptoms|join(', ') }}</small><br>
+        <small>Remedy: {{ p.remedy }}</small>
+      </li>
+    {% endfor %}
+  </ul>
+</div>
+{% endblock %}

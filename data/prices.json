@@ -1,0 +1,26 @@
+[
+  {
+    "market": "Pune",
+    "commodity": "Wheat",
+    "unit": "Quintal",
+    "price": 2450,
+    "currency": "INR",
+    "date": "2025-08-16"
+  },
+  {
+    "market": "Nashik",
+    "commodity": "Onion",
+    "unit": "Quintal",
+    "price": 1850,
+    "currency": "INR",
+    "date": "2025-08-16"
+  },
+  {
+    "market": "Nagpur",
+    "commodity": "Soybean",
+    "unit": "Quintal",
+    "price": 4560,
+    "currency": "INR",
+    "date": "2025-08-16"
+  }
+]

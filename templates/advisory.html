@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="bg-white p-4 rounded-4 shadow-sm">
+  <h3 class="mb-3">{{ txt["advisory_tips"] }}</h3>
+  <form class="row g-2 mb-3" method="get">
+    <div class="col-md-5">
+      <input class="form-control" type="text" name="q" value="{{ q }}" placeholder="{{ txt['crop'] }}">
+    </div>
+    <div class="col-md-4">
+      <input class="form-control" type="text" name="season" value="{{ season }}" placeholder="{{ txt['season'] }} (Kharif/Rabi/Zaid)">
+    </div>
+    <div class="col-md-3">
+      <button class="btn btn-success w-100" type="submit">{{ txt['search'] }}</button>
+    </div>
+  </form>
+  <ul class="list-group">
+    {% for t in tips %}
+      <li class="list-group-item">
+        <div class="d-flex justify-content-between">
+          <div>
+            <span class="badge badge-soft me-2">{{ t.lang.upper() }}</span>
+            <strong>{{ t.crop }}</strong> • {{ t.season }}
+          </div>
+        </div>
+        <div class="text-muted mt-1">{{ t.content }}</div>
+      </li>
+    {% else %}
+      <li class="list-group-item text-muted">No tips found.</li>
+    {% endfor %}
+  </ul>
+</div>
+{% endblock %}

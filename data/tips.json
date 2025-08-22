@@ -1,0 +1,32 @@
+[
+  {
+    "crop": "Wheat",
+    "season": "Rabi",
+    "lang": "en",
+    "content": "Sow certified seeds and maintain 18–22°C during germination."
+  },
+  {
+    "crop": "Wheat",
+    "season": "Rabi",
+    "lang": "hi",
+    "content": "प्रमाणित बीज बोएं और अंकुरण के लिए 18–22°C बनाए रखें।"
+  },
+  {
+    "crop": "Wheat",
+    "season": "Rabi",
+    "lang": "mr",
+    "content": "प्रमाणित बियाणे पेरा आणि अंकुरणासाठी 18–22°C ठेवा."
+  },
+  {
+    "crop": "Onion",
+    "season": "Kharif",
+    "lang": "en",
+    "content": "Ensure well-drained soil; avoid waterlogging to prevent rot."
+  },
+  {
+    "crop": "Soybean",
+    "season": "Kharif",
+    "lang": "en",
+    "content": "Use seed treatment with fungicide to reduce seed-borne disease."
+  }
+]

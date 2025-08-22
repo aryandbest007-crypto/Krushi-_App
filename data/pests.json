@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Aphids",
+    "symptoms": [
+      "curling leaves",
+      "sticky honeydew",
+      "clusters on tender shoots"
+    ],
+    "remedy": "Spray neem oil (2–3 ml/L) in evening; encourage ladybird beetles."
+  },
+  {
+    "name": "Fruit borer",
+    "symptoms": [
+      "holes in fruits",
+      "frass near bore entry",
+      "wilting shoots"
+    ],
+    "remedy": "Use pheromone traps; remove affected fruits; Bacillus thuringiensis spray."
+  }
+]

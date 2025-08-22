@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="p-5 bg-white rounded-4 shadow-sm">
+    <h1 class="display-6 mb-1"><i class="bi bi-seedling"></i> {{ txt["welcome"] }}</h1>
+    <p class="lead">{{ txt["tagline"] }}</p>
+    <div class="row g-3 mt-3">
+      <div class="col-md-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title"><i class="bi bi-journal-text"></i> {{ txt["nav_advisory"] }}</h5>
+            <p class="card-text">Get season-wise tips by crop in your language.</p>
+            <a href="{{ url_for('advisory') }}" class="btn btn-success">Open</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title"><i class="bi bi-cash-coin"></i> {{ txt["nav_prices"] }}</h5>
+            <p class="card-text">See recent local market prices and add new entries (admin).</p>
+            <a href="{{ url_for('prices') }}" class="btn btn-success">Open</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="card-title"><i class="bi bi-bug"></i> {{ txt["nav_pests"] }}</h5>
+            <p class="card-text">Describe symptoms and get likely pest & remedy.</p>
+            <a href="{{ url_for('pests') }}" class="btn btn-success">Open</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endblock %}
